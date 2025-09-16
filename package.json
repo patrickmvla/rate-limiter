@@ -1,0 +1,35 @@
+{
+  "name": "rate-limiter",
+  "module": "index.ts",
+   "scripts": {
+    "dev": "bun run --watch src/examples/basic-api/server.ts",
+    "build": "bun build src/index.ts --outdir dist --target bun",
+    "test": "bun test",
+    "test:watch": "bun test --watch",
+    "bench": "bun run src/examples/benchmarks/performance.ts",
+    "lint": "bunx @biomejs/biome check .",
+    "format": "bunx @biomejs/biome format --write ."
+  },
+  "keywords": [
+    "rate-limiter",
+    "bun",
+    "middleware",
+    "api",
+    "throttle"
+  ],
+  "author": "Patrick Mvula",
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/express": "^5.0.3"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ioredis": "^5.7.0"
+  }
+}
